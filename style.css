@@ -1,0 +1,64 @@
+:root {
+  --ink: #202124;
+  --muted: #6c757d;
+  --accent: #4263eb;
+  --soft: #f6f7f9;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { color: var(--ink); font-family: Arial, Helvetica, sans-serif; line-height: 1.7; }
+.navbar { min-height: 70px; }
+.navbar-brand { letter-spacing: -0.5px; font-size: 1.35rem; }
+.brand-dot, .accent-text { color: var(--accent); }
+.nav-link { color: #555 !important; font-size: .94rem; margin-left: .6rem; }
+.nav-link:hover { color: var(--accent) !important; }
+.hero-section { background: #fbfbfc; }
+.min-vh-75 { min-height: 75vh; }
+.eyebrow { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: 2px; }
+.hero-copy { max-width: 620px; }
+.hero-card { background: #202124; color: white; padding: 2.4rem; border-radius: 12px; }
+.hero-card-label { color: #aebcff; font-size: .72rem; letter-spacing: 2px; font-weight: 700; }
+.hero-card h3 { font-size: 2.4rem; line-height: 1.2; margin: 1.3rem 0; }
+.hero-card p { color: #c5c7cc; }
+.social-links a, .contact-small a { color: #4d5560; text-decoration: none; font-size: .9rem; }
+.social-links a:hover, .contact-small a:hover { color: var(--accent); }
+.social-links span, .contact-small span { color: #adb5bd; margin: 0 .5rem; }
+.section-padding { padding: 90px 0; }
+.soft-section { background: var(--soft); }
+.section-heading { margin-bottom: 2.5rem; }
+.section-heading h2, .contact-section h2 { font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -1px; }
+.section-copy { color: #5f6368; font-size: 1.08rem; max-width: 760px; }
+.info-panel { background: white; border: 1px solid #e9ecef; border-radius: 10px; padding: 1.4rem; }
+.info-panel p { margin-bottom: 1rem; font-size: .92rem; overflow-wrap: anywhere; }
+.info-panel span { display: block; color: var(--muted); font-size: .75rem; margin-bottom: .15rem; }
+.info-panel a { color: var(--ink); text-decoration: none; }
+.info-panel a:hover { color: var(--accent); }
+.skill-card, .project-card { background: white; border: 1px solid #e9ecef; border-radius: 10px; padding: 1.5rem; }
+.skill-card h5 { font-size: 1rem; font-weight: 700; margin-bottom: 1rem; }
+.skill-tags, .tech-list { display: flex; flex-wrap: wrap; gap: .5rem; }
+.skill-tags span, .tech-list span { background: #f0f2f5; color: #454b54; border-radius: 5px; padding: .32rem .65rem; font-size: .78rem; }
+.project-card { padding: 1.7rem; }
+.project-topline { display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .7rem; font-weight: 700; letter-spacing: 1px; margin-bottom: 1.2rem; }
+.project-status { color: var(--accent); letter-spacing: .5px; }
+.project-card h3 { font-size: 1.55rem; font-weight: 700; margin-bottom: .2rem; }
+.project-subtitle { color: var(--accent); font-size: .9rem; font-weight: 600; margin-bottom: 1rem; }
+.project-card p, .project-card li { color: #666; font-size: .91rem; }
+.project-card ul { padding-left: 1.1rem; margin-bottom: 1.3rem; }
+.project-card li { margin-bottom: .45rem; }
+.timeline { max-width: 850px; }
+.timeline-item { display: grid; grid-template-columns: 105px 1fr; gap: 1.5rem; padding: 0 0 2rem 0; margin-bottom: 1.5rem; border-bottom: 1px solid #e1e4e8; }
+.timeline-item:last-child { border-bottom: 0; margin-bottom: 0; }
+.timeline-year { color: var(--accent); font-size: .82rem; font-weight: 700; }
+.timeline-item h5 { font-size: 1.05rem; font-weight: 700; }
+.timeline-item p { color: #62676e; font-size: .92rem; }
+.contact-section { background: #fff; }
+.contact-section h2 { max-width: 620px; }
+footer { background: #fff; }
+.back-to-top { position: fixed; right: 22px; bottom: 22px; width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--ink); color: white; font-size: 1.3rem; display: none; box-shadow: 0 4px 14px #0002; }
+.back-to-top.show { display: block; }
+@media (max-width: 767px) {
+  .min-vh-75 { min-height: 65vh; padding: 4rem 0; }
+  .section-padding { padding: 65px 0; }
+  .timeline-item { grid-template-columns: 1fr; gap: .35rem; }
+  .project-card { padding: 1.3rem; }
+}
